@@ -1,0 +1,51 @@
+.formulario-container {
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #5b5b5b;
+  border: 3px solid #8e44ad;
+  border-radius: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(142, 68, 173, 0.2);
+}
+
+.campo {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo input {
+  padding: 9px;
+  background-color: #2d2d2d;
+  border: 2px solid #444444;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+button {
+  width: 40%;
+  padding: 14px;
+  background-color: #8e44ad;
+  color: #ffffff;
+  border: 2px solid #a29bfe;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-align: justify;
+}
+
+button:hover {
+  background-color: #9b59b6;
+  transform: translateY(-2px);
+}
+
